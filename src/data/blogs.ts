@@ -1,0 +1,210 @@
+export interface BlogArticle {
+  id: string;
+  title: string;
+  subtitle: string;
+  category: string;
+  type: 'article' | 'video';
+  url: string;
+  color: string; // background color
+  emoji: string; // large emoji illustration
+}
+
+export const BLOG_CATEGORIES = [
+  'Featured',
+  'Health Bites',
+  'Mindfulness',
+  'Exercise',
+  'Nutrition',
+  'Smoking Cessation',
+  'Awareness',
+];
+
+export const BLOG_ARTICLES: BlogArticle[] = [
+  // Featured
+  {
+    id: 'b-1',
+    title: 'Effective Coping Techniques for Anxiety',
+    subtitle: 'Learn practical strategies to manage everyday anxiety.',
+    category: 'Featured',
+    type: 'article',
+    url: 'https://www.healthline.com/health/anxiety/coping-techniques',
+    color: '#E3F2FD',
+    emoji: '🧘‍♀️',
+  },
+  {
+    id: 'b-2',
+    title: 'The Connection Between Employee Wellness and Stress',
+    subtitle: 'Wellness is the antidote to workplace stress.',
+    category: 'Featured',
+    type: 'article',
+    url: 'https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work',
+    color: '#FFF3E0',
+    emoji: '🌱',
+  },
+  // Health Bites
+  {
+    id: 'b-3',
+    title: 'Work-Life Balance: Sustainable Success',
+    subtitle: 'It\'s about working smart, not doing less.',
+    category: 'Health Bites',
+    type: 'article',
+    url: 'https://www.healthline.com/health/working-from-home-tips',
+    color: '#E8F5E9',
+    emoji: '⚖️',
+  },
+  {
+    id: 'b-4',
+    title: 'Stress Management: Stay Calm, Focused',
+    subtitle: 'Stress is part of life — learn to manage it.',
+    category: 'Health Bites',
+    type: 'article',
+    url: 'https://www.mayoclinic.org/healthy-lifestyle/stress-management/basics/stress-basics/hlv-20049495',
+    color: '#F3E5F5',
+    emoji: '😌',
+  },
+  {
+    id: 'b-5',
+    title: 'How Sleep Affects Your Productivity',
+    subtitle: 'Quality sleep is the foundation of peak performance.',
+    category: 'Health Bites',
+    type: 'article',
+    url: 'https://www.sleepfoundation.org/how-sleep-works/how-sleep-affects-productivity',
+    color: '#E0F7FA',
+    emoji: '😴',
+  },
+  // Mindfulness
+  {
+    id: 'b-6',
+    title: 'Beginner\'s Guide to Meditation',
+    subtitle: 'Start your mindfulness journey in just 5 minutes a day.',
+    category: 'Mindfulness',
+    type: 'article',
+    url: 'https://www.headspace.com/meditation/meditation-for-beginners',
+    color: '#FFF9C4',
+    emoji: '🧠',
+  },
+  {
+    id: 'b-7',
+    title: 'Breathing Exercises for Instant Calm',
+    subtitle: 'Simple techniques you can do anywhere.',
+    category: 'Mindfulness',
+    type: 'article',
+    url: 'https://www.healthline.com/health/breathing-exercises-for-anxiety',
+    color: '#E8EAF6',
+    emoji: '🌬️',
+  },
+  {
+    id: 'b-8',
+    title: 'Mindful Eating: A Practical Guide',
+    subtitle: 'Transform your relationship with food.',
+    category: 'Mindfulness',
+    type: 'article',
+    url: 'https://www.helpguide.org/articles/diets/mindful-eating.htm',
+    color: '#FCE4EC',
+    emoji: '🍽️',
+  },
+  // Exercise
+  {
+    id: 'b-9',
+    title: '10-Minute Desk Stretches for Office Workers',
+    subtitle: 'Combat stiffness without leaving your desk.',
+    category: 'Exercise',
+    type: 'article',
+    url: 'https://www.healthline.com/health/deskercise',
+    color: '#E0F2F1',
+    emoji: '🤸',
+  },
+  {
+    id: 'b-10',
+    title: 'Walking for Weight Loss: A Complete Guide',
+    subtitle: 'How daily walks can transform your health.',
+    category: 'Exercise',
+    type: 'article',
+    url: 'https://www.healthline.com/nutrition/walking-for-weight-loss',
+    color: '#FBE9E7',
+    emoji: '🚶‍♂️',
+  },
+  {
+    id: 'b-11',
+    title: 'Strength Training Basics for Beginners',
+    subtitle: 'Build muscle and boost metabolism safely.',
+    category: 'Exercise',
+    type: 'video',
+    url: 'https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046670',
+    color: '#EFEBE9',
+    emoji: '💪',
+  },
+  // Nutrition
+  {
+    id: 'b-12',
+    title: 'Meal Prep 101: Save Time, Eat Healthy',
+    subtitle: 'Plan your week of nutritious meals in one session.',
+    category: 'Nutrition',
+    type: 'article',
+    url: 'https://www.eatingwell.com/article/290545/meal-prep-101/',
+    color: '#F1F8E9',
+    emoji: '🥗',
+  },
+  {
+    id: 'b-13',
+    title: 'Understanding Macros: Protein, Carbs, Fats',
+    subtitle: 'A simple breakdown of what your body needs.',
+    category: 'Nutrition',
+    type: 'article',
+    url: 'https://www.healthline.com/nutrition/how-to-count-macros',
+    color: '#FFF8E1',
+    emoji: '🍳',
+  },
+  {
+    id: 'b-14',
+    title: 'Hydration: How Much Water Do You Really Need?',
+    subtitle: 'The science behind daily water intake.',
+    category: 'Nutrition',
+    type: 'article',
+    url: 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256',
+    color: '#E3F2FD',
+    emoji: '💧',
+  },
+  // Smoking Cessation
+  {
+    id: 'b-15',
+    title: 'Health Benefits of Quitting Smoking',
+    subtitle: 'Life-changing benefits and wellness milestones.',
+    category: 'Smoking Cessation',
+    type: 'article',
+    url: 'https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation',
+    color: '#FFEBEE',
+    emoji: '🚭',
+  },
+  {
+    id: 'b-16',
+    title: 'Strategies to Quit Smoking for Good',
+    subtitle: 'Evidence-based approaches that work.',
+    category: 'Smoking Cessation',
+    type: 'article',
+    url: 'https://www.healthline.com/health/quit-smoking/tips-for-quitting',
+    color: '#FBE9E7',
+    emoji: '🌿',
+  },
+  // Awareness
+  {
+    id: 'b-17',
+    title: 'Mental Health Awareness at Work',
+    subtitle: 'Breaking the stigma in the workplace.',
+    category: 'Awareness',
+    type: 'article',
+    url: 'https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work',
+    color: '#E8F5E9',
+    emoji: '💚',
+  },
+  {
+    id: 'b-18',
+    title: 'Recognizing Burnout Before It\'s Too Late',
+    subtitle: 'Early signs and what to do about them.',
+    category: 'Awareness',
+    type: 'article',
+    url: 'https://www.helpguide.org/articles/stress/burnout-prevention-and-recovery.htm',
+    color: '#F3E5F5',
+    emoji: '🔥',
+  },
+];
